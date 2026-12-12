@@ -21,7 +21,7 @@ pipeline {
                 // Tworzenie katalogu dla skompilowanych klas
                 bat 'if not exist build\\classes mkdir build\\classes'
                 // Kompilacja Main.java
-                bat '"%JAVA_HOME%\\bin\\javac" -d build\\classes Main.java'
+                bat '"%JAVA_HOME%\\bin\\javac"'
             }
         }
 
